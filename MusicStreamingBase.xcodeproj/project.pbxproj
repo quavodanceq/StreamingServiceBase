@@ -1,0 +1,576 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		640A95DD2ED05B5B007EF485 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 640A95BB2ED05B59007EF485 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 640A95C22ED05B59007EF485;
+			remoteInfo = MusicStreamingBase;
+		};
+		640A95E72ED05B5B007EF485 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 640A95BB2ED05B59007EF485 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 640A95C22ED05B59007EF485;
+			remoteInfo = MusicStreamingBase;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		640A95C32ED05B59007EF485 /* MusicStreamingBase.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MusicStreamingBase.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		640A95DC2ED05B5B007EF485 /* MusicStreamingBaseTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MusicStreamingBaseTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		640A95E62ED05B5B007EF485 /* MusicStreamingBaseUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MusicStreamingBaseUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		640A95EE2ED05B5B007EF485 /* Exceptions for "MusicStreamingBase" folder in "MusicStreamingBase" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 640A95C22ED05B59007EF485 /* MusicStreamingBase */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		640A95C52ED05B59007EF485 /* MusicStreamingBase */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				640A95EE2ED05B5B007EF485 /* Exceptions for "MusicStreamingBase" folder in "MusicStreamingBase" target */,
+			);
+			path = MusicStreamingBase;
+			sourceTree = "<group>";
+		};
+		640A95DF2ED05B5B007EF485 /* MusicStreamingBaseTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MusicStreamingBaseTests;
+			sourceTree = "<group>";
+		};
+		640A95E92ED05B5B007EF485 /* MusicStreamingBaseUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MusicStreamingBaseUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		640A95C02ED05B59007EF485 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		640A95D92ED05B5B007EF485 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		640A95E32ED05B5B007EF485 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		640A95BA2ED05B59007EF485 = {
+			isa = PBXGroup;
+			children = (
+				640A95C52ED05B59007EF485 /* MusicStreamingBase */,
+				640A95DF2ED05B5B007EF485 /* MusicStreamingBaseTests */,
+				640A95E92ED05B5B007EF485 /* MusicStreamingBaseUITests */,
+				640A95C42ED05B59007EF485 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		640A95C42ED05B59007EF485 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				640A95C32ED05B59007EF485 /* MusicStreamingBase.app */,
+				640A95DC2ED05B5B007EF485 /* MusicStreamingBaseTests.xctest */,
+				640A95E62ED05B5B007EF485 /* MusicStreamingBaseUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		640A95C22ED05B59007EF485 /* MusicStreamingBase */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 640A95EF2ED05B5B007EF485 /* Build configuration list for PBXNativeTarget "MusicStreamingBase" */;
+			buildPhases = (
+				640A95BF2ED05B59007EF485 /* Sources */,
+				640A95C02ED05B59007EF485 /* Frameworks */,
+				640A95C12ED05B59007EF485 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				640A95C52ED05B59007EF485 /* MusicStreamingBase */,
+			);
+			name = MusicStreamingBase;
+			packageProductDependencies = (
+			);
+			productName = MusicStreamingBase;
+			productReference = 640A95C32ED05B59007EF485 /* MusicStreamingBase.app */;
+			productType = "com.apple.product-type.application";
+		};
+		640A95DB2ED05B5B007EF485 /* MusicStreamingBaseTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 640A95F42ED05B5B007EF485 /* Build configuration list for PBXNativeTarget "MusicStreamingBaseTests" */;
+			buildPhases = (
+				640A95D82ED05B5B007EF485 /* Sources */,
+				640A95D92ED05B5B007EF485 /* Frameworks */,
+				640A95DA2ED05B5B007EF485 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				640A95DE2ED05B5B007EF485 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				640A95DF2ED05B5B007EF485 /* MusicStreamingBaseTests */,
+			);
+			name = MusicStreamingBaseTests;
+			packageProductDependencies = (
+			);
+			productName = MusicStreamingBaseTests;
+			productReference = 640A95DC2ED05B5B007EF485 /* MusicStreamingBaseTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		640A95E52ED05B5B007EF485 /* MusicStreamingBaseUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 640A95F72ED05B5B007EF485 /* Build configuration list for PBXNativeTarget "MusicStreamingBaseUITests" */;
+			buildPhases = (
+				640A95E22ED05B5B007EF485 /* Sources */,
+				640A95E32ED05B5B007EF485 /* Frameworks */,
+				640A95E42ED05B5B007EF485 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				640A95E82ED05B5B007EF485 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				640A95E92ED05B5B007EF485 /* MusicStreamingBaseUITests */,
+			);
+			name = MusicStreamingBaseUITests;
+			packageProductDependencies = (
+			);
+			productName = MusicStreamingBaseUITests;
+			productReference = 640A95E62ED05B5B007EF485 /* MusicStreamingBaseUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		640A95BB2ED05B59007EF485 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					640A95C22ED05B59007EF485 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					640A95DB2ED05B5B007EF485 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 640A95C22ED05B59007EF485;
+					};
+					640A95E52ED05B5B007EF485 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 640A95C22ED05B59007EF485;
+					};
+				};
+			};
+			buildConfigurationList = 640A95BE2ED05B59007EF485 /* Build configuration list for PBXProject "MusicStreamingBase" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 640A95BA2ED05B59007EF485;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 640A95C42ED05B59007EF485 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				640A95C22ED05B59007EF485 /* MusicStreamingBase */,
+				640A95DB2ED05B5B007EF485 /* MusicStreamingBaseTests */,
+				640A95E52ED05B5B007EF485 /* MusicStreamingBaseUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		640A95C12ED05B59007EF485 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		640A95DA2ED05B5B007EF485 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		640A95E42ED05B5B007EF485 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		640A95BF2ED05B59007EF485 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		640A95D82ED05B5B007EF485 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		640A95E22ED05B5B007EF485 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		640A95DE2ED05B5B007EF485 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 640A95C22ED05B59007EF485 /* MusicStreamingBase */;
+			targetProxy = 640A95DD2ED05B5B007EF485 /* PBXContainerItemProxy */;
+		};
+		640A95E82ED05B5B007EF485 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 640A95C22ED05B59007EF485 /* MusicStreamingBase */;
+			targetProxy = 640A95E72ED05B5B007EF485 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		640A95F02ED05B5B007EF485 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = V8ALJCTXD3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MusicStreamingBase/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = QvdTeam.MusicStreamingBase;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		640A95F12ED05B5B007EF485 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = V8ALJCTXD3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MusicStreamingBase/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = QvdTeam.MusicStreamingBase;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		640A95F22ED05B5B007EF485 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = V8ALJCTXD3;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		640A95F32ED05B5B007EF485 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = V8ALJCTXD3;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		640A95F52ED05B5B007EF485 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = V8ALJCTXD3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = QvdTeam.MusicStreamingBaseTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MusicStreamingBase.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MusicStreamingBase";
+			};
+			name = Debug;
+		};
+		640A95F62ED05B5B007EF485 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = V8ALJCTXD3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = QvdTeam.MusicStreamingBaseTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MusicStreamingBase.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MusicStreamingBase";
+			};
+			name = Release;
+		};
+		640A95F82ED05B5B007EF485 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = V8ALJCTXD3;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = QvdTeam.MusicStreamingBaseUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MusicStreamingBase;
+			};
+			name = Debug;
+		};
+		640A95F92ED05B5B007EF485 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = V8ALJCTXD3;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = QvdTeam.MusicStreamingBaseUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MusicStreamingBase;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		640A95BE2ED05B59007EF485 /* Build configuration list for PBXProject "MusicStreamingBase" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				640A95F22ED05B5B007EF485 /* Debug */,
+				640A95F32ED05B5B007EF485 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		640A95EF2ED05B5B007EF485 /* Build configuration list for PBXNativeTarget "MusicStreamingBase" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				640A95F02ED05B5B007EF485 /* Debug */,
+				640A95F12ED05B5B007EF485 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		640A95F42ED05B5B007EF485 /* Build configuration list for PBXNativeTarget "MusicStreamingBaseTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				640A95F52ED05B5B007EF485 /* Debug */,
+				640A95F62ED05B5B007EF485 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		640A95F72ED05B5B007EF485 /* Build configuration list for PBXNativeTarget "MusicStreamingBaseUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				640A95F82ED05B5B007EF485 /* Debug */,
+				640A95F92ED05B5B007EF485 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 640A95BB2ED05B59007EF485 /* Project object */;
+}
