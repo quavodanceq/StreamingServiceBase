@@ -6,6 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		640A95FC2ED06148007EF485 /* XCoordinator in Frameworks */ = {isa = PBXBuildFile; productRef = 640A95FB2ED06148007EF485 /* XCoordinator */; };
+		640A95FE2ED06148007EF485 /* XCoordinatorCombine in Frameworks */ = {isa = PBXBuildFile; productRef = 640A95FD2ED06148007EF485 /* XCoordinatorCombine */; };
+		640A96002ED06148007EF485 /* XCoordinatorRx in Frameworks */ = {isa = PBXBuildFile; productRef = 640A95FF2ED06148007EF485 /* XCoordinatorRx */; };
+		64AFF67D2ED85CF6000DADD7 /* Swinject in Frameworks */ = {isa = PBXBuildFile; productRef = 64AFF67C2ED85CF6000DADD7 /* Swinject */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		640A95DD2ED05B5B007EF485 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -65,6 +72,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				640A95FE2ED06148007EF485 /* XCoordinatorCombine in Frameworks */,
+				640A95FC2ED06148007EF485 /* XCoordinator in Frameworks */,
+				640A96002ED06148007EF485 /* XCoordinatorRx in Frameworks */,
+				64AFF67D2ED85CF6000DADD7 /* Swinject in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -125,6 +136,10 @@
 			);
 			name = MusicStreamingBase;
 			packageProductDependencies = (
+				640A95FB2ED06148007EF485 /* XCoordinator */,
+				640A95FD2ED06148007EF485 /* XCoordinatorCombine */,
+				640A95FF2ED06148007EF485 /* XCoordinatorRx */,
+				64AFF67C2ED85CF6000DADD7 /* Swinject */,
 			);
 			productName = MusicStreamingBase;
 			productReference = 640A95C32ED05B59007EF485 /* MusicStreamingBase.app */;
@@ -208,6 +223,10 @@
 			);
 			mainGroup = 640A95BA2ED05B59007EF485;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				640A95FA2ED06148007EF485 /* XCRemoteSwiftPackageReference "XCoordinator" */,
+				64AFF67B2ED85CF6000DADD7 /* XCRemoteSwiftPackageReference "Swinject" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 640A95C42ED05B59007EF485 /* Products */;
 			projectDirPath = "";
@@ -294,7 +313,6 @@
 				INFOPLIST_FILE = MusicStreamingBase/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -322,7 +340,6 @@
 				INFOPLIST_FILE = MusicStreamingBase/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -571,6 +588,48 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		640A95FA2ED06148007EF485 /* XCRemoteSwiftPackageReference "XCoordinator" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/quickbirdstudios/XCoordinator";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.2.1;
+			};
+		};
+		64AFF67B2ED85CF6000DADD7 /* XCRemoteSwiftPackageReference "Swinject" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Swinject/Swinject.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.10.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		640A95FB2ED06148007EF485 /* XCoordinator */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 640A95FA2ED06148007EF485 /* XCRemoteSwiftPackageReference "XCoordinator" */;
+			productName = XCoordinator;
+		};
+		640A95FD2ED06148007EF485 /* XCoordinatorCombine */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 640A95FA2ED06148007EF485 /* XCRemoteSwiftPackageReference "XCoordinator" */;
+			productName = XCoordinatorCombine;
+		};
+		640A95FF2ED06148007EF485 /* XCoordinatorRx */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 640A95FA2ED06148007EF485 /* XCRemoteSwiftPackageReference "XCoordinator" */;
+			productName = XCoordinatorRx;
+		};
+		64AFF67C2ED85CF6000DADD7 /* Swinject */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 64AFF67B2ED85CF6000DADD7 /* XCRemoteSwiftPackageReference "Swinject" */;
+			productName = Swinject;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 640A95BB2ED05B59007EF485 /* Project object */;
 }

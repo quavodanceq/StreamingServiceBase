@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "37AF0FC3-34CE-4446-A485-E1471706BDC2"
+   type = "1"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "C98A9152-F243-4279-A668-E315C9911E1C"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MusicStreamingBase/Application.Coordiantor.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "10"
+            endingLineNumber = "10"
+            landmarkName = "Application"
+            landmarkType = "21">
+            <Locations>
+               <Location
+                  uuid = "C98A9152-F243-4279-A668-E315C9911E1C - bf3bfd174acefa0c"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "MusicStreamingBase.Application.Coordinator.deinit"
+                  moduleName = "MusicStreamingBase.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/kuatoralbekov/Desktop/MusicStreamingBase/MusicStreamingBase/Application.Coordiantor.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "0"
+                  endingLineNumber = "0">
+               </Location>
+               <Location
+                  uuid = "C98A9152-F243-4279-A668-E315C9911E1C - 66764f5c87b87288"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "MusicStreamingBase.Application.Coordinator.__deallocating_deinit"
+                  moduleName = "MusicStreamingBase.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/kuatoralbekov/Desktop/MusicStreamingBase/MusicStreamingBase/Application.Coordiantor.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "0"
+                  endingLineNumber = "0">
+               </Location>
+               <Location
+                  uuid = "C98A9152-F243-4279-A668-E315C9911E1C - 96e3296b582f85d6"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "MusicStreamingBase.Application.Coordinator.__allocating_init() -&gt; MusicStreamingBase.Application.Coordinator"
+                  moduleName = "MusicStreamingBase.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/kuatoralbekov/Desktop/MusicStreamingBase/MusicStreamingBase/Application.Coordiantor.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "0"
+                  endingLineNumber = "0">
+               </Location>
+               <Location
+                  uuid = "C98A9152-F243-4279-A668-E315C9911E1C - 516c4faf790b5f6b"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "MusicStreamingBase.Application.Coordinator.init() -&gt; MusicStreamingBase.Application.Coordinator"
+                  moduleName = "MusicStreamingBase.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/kuatoralbekov/Desktop/MusicStreamingBase/MusicStreamingBase/Application.Coordiantor.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "0"
+                  endingLineNumber = "0">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>
