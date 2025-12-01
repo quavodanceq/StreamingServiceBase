@@ -25,7 +25,7 @@ public extension CoordinatorType {
     
     func perform(to route: RouteType, animated: Bool, completion: Action?) {
         let task = Task<Void, Error> { @MainActor in
-            self.trigger(route, with: TransitionOptions.init(animated: animated), completion: completion?.execute)
+            self.trigger(route, with: XCoordinator.TransitionOptions(animated: animated), completion: completion?.execute)
         }
         tasks.append(task)
     }
