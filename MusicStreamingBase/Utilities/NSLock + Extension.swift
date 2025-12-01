@@ -9,6 +9,7 @@ import Foundation
 
 public extension NSLock {
     
+    @discardableResult
     func synchronized<T>(_ task: () -> T) -> T {
         self.lock()
         defer { unlock() }

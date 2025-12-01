@@ -17,7 +17,7 @@ public final class SynchronizedArray<Element> {
         self.value = value
     }
     
-    public subscript(index: Int) {
+    public subscript(index: Int) -> Element {
         get {
             lock.synchronized { value[index] }
         }
@@ -45,13 +45,12 @@ public final class SynchronizedArray<Element> {
     }
 }
 
-public extension SynchronizedArray where Element == Task<Success, Failure>, Failure: Error {
-    func drain() {
+public extension SynchronizedArray {
+    func drain<Success, Failure>() where Element == Task<Success, Failure>, Failure: Error {
         lock.lock()
-        value.forEach {
-            $0.cancel()
-        }
+        value.forEach { $0.cancel() }
         value.removeAll()
         lock.unlock()
     }
 }
+
