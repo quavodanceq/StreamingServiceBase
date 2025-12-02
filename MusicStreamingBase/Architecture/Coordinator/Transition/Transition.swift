@@ -154,3 +154,87 @@ public extension Transition {
         }
     }
 }
+
+public extension Transition where RootViewController == UINavigationController {
+    
+    static func push(_ presentable: Presentable, animation: Animation? = nil, completion: Action? = nil) -> Transition {
+        Transition(presentables: [presentable], animationInUse: nil) { root, options, completionHandler in
+            root.pushViewController(presentable.viewController, animated: options.animated)
+            completion?.execute()
+            completionHandler?()
+        }
+    }
+    
+    static func pop(animation: Animation? = nil, completion: Action? = nil) -> Transition {
+        Transition(presentables: [], animationInUse: nil) { root, options, completionHandler in
+            root.popViewController(animated: options.animated)
+            completion?.execute()
+            completionHandler?()
+        }
+    }
+    
+    static func pop(to presentable: Presentable,animation: Animation? = nil, completion: Action? = nil) -> Transition {
+        Transition(presentables: [presentable], animationInUse: nil) { root, options, completionHandler in
+            if let target = root.viewControllers.first(where: {
+                $0 === presentable.viewController
+            }) {
+                root.popToViewController(target, animated: options.animated)
+                completion?.execute()
+                completionHandler?()
+            } else {
+                completion?.execute()
+                completionHandler?()
+            }
+        }
+    }
+    
+    static func popToRoot(animation: Animation? = nil, completion: Action? = nil) -> Transition {
+        Transition(presentables: [], animationInUse: nil) { root, options, completionHandler in
+            root.popToRootViewController(animated: options.animated)
+            completion?.execute()
+            completionHandler?()
+        }
+    }
+    
+    static func before(_ preTransition: Transition, run transition: Transition, completion: Action? = nil) -> Transition {
+        Transition(presentables: [], animationInUse: nil) { root, options, completionHandler in
+            preTransition.perform(on: root, with: options) {
+                transition.perform(on: root, with: options) {
+                    completion?.execute()
+                    completionHandler?()
+                }
+            }
+        }
+    }
+    
+    static func set(_ presentables: [Presentable], completion: Action? = nil) -> Transition {
+        Transition(presentables: presentables, animationInUse: nil) { root, options, completionHandler in
+            root.setViewControllers(presentables.map {
+                $0.viewController
+            }, animated: options.animated)
+            for presentable in presentables {
+                presentable.presented(from: root)
+            }
+            completion?.execute()
+            completionHandler?()
+        }
+    }
+    
+    static func replace(_ presentable: Presentable, with newPresentable: Presentable, completion: Action? = nil) -> Transition {
+        Transition(presentables: [newPresentable], animationInUse: nil) { root, options, completionHandler in
+            if let index = root.viewControllers.firstIndex(where: {
+                $0 === presentable.viewController
+            }) {
+                var newStack = root.viewControllers
+                newStack[index] = newPresentable.viewController
+                root.setViewControllers(newStack, animated: options.animated)
+                newPresentable.presented(from: root)
+                completion?.execute()
+                completionHandler?()
+            } else {
+                completion?.execute()
+                completionHandler?()
+            }
+        }
+    }
+}
