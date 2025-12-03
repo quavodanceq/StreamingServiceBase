@@ -35,3 +35,28 @@ public extension CoordinatorType {
         window.makeKeyAndVisible()
     }
 }
+
+extension Coordinating{
+    
+    public enum HashState {
+        case parent(Int)
+        case child(parent: Int, initial: Int)
+        
+        public var lastHash: Int {
+            switch self {
+            case let .parent(hash):
+                return hash
+            case let .child(_, hash):
+                return hash
+            }
+        }
+    }
+    
+    public protocol ChildCoordinator: Presentable {
+        var id: String { get }
+        var stillInStack: Bool { get }
+        func setupHashState()
+        func observeTransitions(_ result: Action)
+        func performInitialRoutesIfNeeded(_ result: Action)
+    }
+}
