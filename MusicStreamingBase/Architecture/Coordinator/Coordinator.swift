@@ -2,36 +2,30 @@
 //  Coordinator.swift
 //  MusicStreamingBase
 //
-//  Created by Куат Оралбеков on 28.11.2025.
+//  Created by Куат Оралбеков on 03.12.2025.
 //
 
-import Foundation
-import UIKit
 import XCoordinator
+import UIKit
 
-public enum Coordinating { }
-
-public protocol CoordinatorType: XCoordinator.Coordinator where Self: AnyObject {
+extension Coordinating {
     
-    associatedtype Localization
-    typealias Container = Coordinating.Container
-    var container: Container { get }
-    var tasks: SynchronizedArray<Task<Void, Error>> { get set }
-    func perform(to route: RouteType, animated: Bool, completion: Action?)
-    func setRoot(window: UIWindow)
-}
-
-public extension CoordinatorType {
-    
-    func perform(to route: RouteType, animated: Bool, completion: Action?) {
-        let task = Task<Void, Error> { @MainActor in
-            self.trigger(route, with: XCoordinator.TransitionOptions(animated: animated), completion: completion?.execute)
+    open class Navigation<Route: XCoordinator.Route, Localization>: XCoordinator.NavigationCoordinator<Route>, CoordinatorType {
+        
+        private let localization: Localization
+        public let container: Coordinating.Container
+        public var tasks: SynchronizedArray<Task<Void, Error>> = SynchronizedArray()
+        
+        init(localization: Localization, parent: Container?, root: UINavigationController, initialRoute: Route? = nil) {
+            self.localization = localization
+            self.container = parent?.child(scope: .container) ?? Container()
+            super.init(rootViewController: root, initialRoute: initialRoute)
         }
-        tasks.append(task)
+        
+        deinit {
+            tasks.drain()
+        }
+        
     }
     
-    func setRoot(for window: UIWindow) {
-        window.rootViewController = rootViewController
-        window.makeKeyAndVisible()
-    }
 }
