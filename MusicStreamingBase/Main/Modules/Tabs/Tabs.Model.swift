@@ -21,4 +21,12 @@ extension Tabs {
     struct Context {
         
     }
+    
+    struct Localization {
+        
+    }
+    
+    enum Segue: SegueType {
+        
+    }
 }
